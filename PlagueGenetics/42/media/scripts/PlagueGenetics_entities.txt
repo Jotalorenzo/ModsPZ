@@ -1,0 +1,186 @@
+/* The table of the base: a vanilla workbench of two tiles. No vanilla object is built with these tiles, and the game neither picks
+   them up (no IsMoveAble) nor scraps them (no CanScrap); OnCreate also forbids taking the table apart, which is allowed for
+   everything that is built. So it can only be destroyed, and that gives no material back.
+   The functions are in lua/server/PlagueGenetics/BaseTable.lua and lua/client/PlagueGenetics/BaseTableCheck.lua.
+   The production station and the water reserve follow the same rules (one tile, also free of vanilla objects); their functions are in
+   lua/server/PlagueGenetics/Fixtures.lua and lua/client/PlagueGenetics/FixtureCheck.lua. The capacity of both is set by the mod. */
+module PlagueGenetics
+{
+    imports
+    {
+        Base
+    }
+
+    entity PG_BaseTable
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_PG_BaseTable,
+            uiEnabled = false,
+        }
+        component SpriteConfig
+        {
+            OnIsValid = PlagueGeneticsTable.OnIsValid,
+            OnCreate = PlagueGeneticsTable.OnCreate,
+
+            face S
+            {
+                layer
+                {
+                    row = crafted_02_0 crafted_02_1,
+                }
+            }
+            face E
+            {
+                layer
+                {
+                    row = crafted_02_3,
+                    row = crafted_02_2,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildWallHammer,
+            time = 200,
+            SkillRequired = Woodwork:3,
+            xpAward = Woodwork:30,
+            category = Furniture,
+            Tags = Carpentry;Furniture,
+            Tooltip = Tooltip_PG_BaseTable,
+            inputs
+            {
+                item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+                item 8 [Base.Plank],
+                item 8 [Base.Nails],
+            }
+        }
+    }
+
+    entity PG_ProductionStation
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_PG_ProductionStation,
+            uiEnabled = false,
+        }
+        component SpriteConfig
+        {
+            OnIsValid = PlagueGeneticsFixtures.PG_ProductionStation_OnIsValid,
+            OnCreate = PlagueGeneticsFixtures.PG_ProductionStation_OnCreate,
+
+            face S
+            {
+                layer
+                {
+                    row = crafted_02_64,
+                }
+            }
+
+            face E
+            {
+                layer
+                {
+                    row = crafted_02_69,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildWallHammer,
+            time = 200,
+            SkillRequired = Woodwork:3,
+            xpAward = Woodwork:30,
+            category = Furniture,
+            Tags = Carpentry;Furniture,
+            Tooltip = Tooltip_PG_ProductionStation,
+            inputs
+            {
+                item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+                item 6 [Base.Plank],
+                item 8 [Base.Nails],
+                item 4 [Base.ScrapMetal],
+            }
+        }
+    }
+
+    entity PG_WaterReserve
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_PG_WaterReserve,
+            uiEnabled = false,
+        }
+        component FluidContainer
+        {
+            ContainerName = Collector,
+            Capacity = 400.0,
+            RainFactor = 0.4,
+            FillsWithCleanWater = true,
+            InitialPercentMin = 0.0,
+            InitialPercentMax = 0.0,
+            whitelist
+            {
+                fluid = Water,
+            }
+        }
+        component SpriteConfig
+        {
+            OnIsValid = PlagueGeneticsFixtures.PG_WaterReserve_OnIsValid,
+            OnCreate = PlagueGeneticsFixtures.PG_WaterReserve_OnCreate,
+
+            face S
+            {
+                layer
+                {
+                    row = crafted_02_81,
+                }
+            }
+        }
+        component CraftRecipe
+        {
+            timedAction = BuildWallHammer,
+            time = 200,
+            SkillRequired = Woodwork:3,
+            xpAward = Woodwork:30,
+            category = Furniture,
+            Tags = Carpentry;Furniture,
+            Tooltip = Tooltip_PG_WaterReserve,
+            inputs
+            {
+                item 1 tags[base:hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+                item 10 [Base.Stone2],
+                item 4 [Base.Plank],
+                item 4 [Base.Nails],
+            }
+        }
+    }
+}
+
+module Base
+{
+    xuiSkin default
+    {
+        entity ES_PG_BaseTable
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = PG_BaseTable,
+            Icon = Build_TableLargeWood,
+        }
+        entity ES_PG_ProductionStation
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = PG_ProductionStation,
+            Icon = Build_CrateMetal,
+        }
+        entity ES_PG_WaterReserve
+        {
+            LuaWindowClass = ISEntityWindow,
+            DisplayName = PG_WaterReserve,
+            Icon = Build_RainCollectorBarrel,
+        }
+    }
+}

@@ -1,0 +1,1 @@
+-- Admin editor removed. Fixed locations are defined in shared/ToxicZones/Logic.lua.

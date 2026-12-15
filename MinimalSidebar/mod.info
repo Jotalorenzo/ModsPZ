@@ -1,0 +1,6 @@
+name=Minimal Sidebar (Auto Hide)
+id=MinimalSidebar
+description=Automatically hides sidebar shortcuts when not hovering. If an item is equipped, it remains visible as a floating icon, while all others remain hidden until you hover.
+poster=poster.png
+author=Devilzcore
+modversion=1.4

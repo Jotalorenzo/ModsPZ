@@ -1,0 +1,9 @@
+name=ViewpointVisualFixes
+id=ViewpointVisualFixes
+description=Independent visual repairs for Viewpoint: window materials, replacement-model clipping, wall alignment, ceilings and structural surfaces. Delete > Graphics > Viewpoint Visual Fixes.
+modversion=0.10.5
+versionMin=42.22
+versionMax=42.23
+require=\ZombieBuddy,\Viewpoint
+javaJarFile=media/java/client/ViewpointVisualFixes.jar
+javaPkgName=boundaryfix

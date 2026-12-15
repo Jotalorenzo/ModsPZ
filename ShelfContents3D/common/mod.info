@@ -1,0 +1,14 @@
+name=Shelf Contents 3D (Viewpoint)
+id=ShelfContents3D
+description=Shelves, store coolers, bookcases, racks and counters show the items that are really in them, each with its own 3D model, in Viewpoint's first-person view. They empty as you loot them and fill as you store things. Replaces Visible Loot's stand-in goods on the furniture it covers. Drawers, doors and fridge doors open when you look at them, with sound. In multiplayer the other players see the drawers and doors you open.
+author=Eugenio
+modversion=0.6.8
+versionMin=42.21
+versionMax=42.23
+poster=poster.png
+
+require=\ZombieBuddy,\Viewpoint
+loadModAfter=Viewpoint,PZVoxelStudioViewpoint,ViewpointVisibleLoot,ViewpointLivingProps,ProjectViewpointShelves
+ZBVersionMin=2.3.0
+javaJarFile=media/java/client/ShelfContents3D.jar
+javaPkgName=shelfcontents

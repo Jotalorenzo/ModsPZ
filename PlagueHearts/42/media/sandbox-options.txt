@@ -1,0 +1,381 @@
+VERSION = 1,
+
+option PlagueHearts.InitialHearts
+{
+    type = integer, min = 0, max = 100, default = 10, page = PlagueHearts, translation = PlagueHearts_InitialHearts,
+}
+
+option PlagueHearts.Tier3Count
+{
+    type = integer, min = 0, max = 10, default = 3, page = PlagueHearts, translation = PlagueHearts_Tier3Count,
+}
+
+option PlagueHearts.MaxHearts
+{
+    type = integer, min = 1, max = 200, default = 20, page = PlagueHearts, translation = PlagueHearts_MaxHearts,
+}
+
+option PlagueHearts.EvolveDays
+{
+    type = integer, min = 1, max = 365, default = 10, page = PlagueHearts, translation = PlagueHearts_EvolveDays,
+}
+
+option PlagueHearts.SpreadDays
+{
+    type = integer, min = 1, max = 365, default = 7, page = PlagueHearts, translation = PlagueHearts_SpreadDays,
+}
+
+option PlagueHearts.SpreadRadius
+{
+    type = integer, min = 50, max = 2000, default = 300, page = PlagueHearts, translation = PlagueHearts_SpreadRadius,
+}
+
+option PlagueHearts.Tier3Spreads
+{
+    type = boolean, default = false, page = PlagueHearts, translation = PlagueHearts_Tier3Spreads,
+}
+
+option PlagueHearts.ContamRisePerMin
+{
+    type = double, min = 0.0, max = 100.0, default = 8.0, page = PlagueHearts, translation = PlagueHearts_ContamRisePerMin,
+}
+
+option PlagueHearts.ContamFallPerMin
+{
+    type = double, min = 0.0, max = 100.0, default = 2.0, page = PlagueHearts, translation = PlagueHearts_ContamFallPerMin,
+}
+
+option PlagueHearts.DeconFallPerMin
+{
+    type = double, min = 0.0, max = 1000.0, default = 40.0, page = PlagueHearts, translation = PlagueHearts_DeconFallPerMin,
+}
+
+option PlagueHearts.Threshold1
+{
+    type = integer, min = 1, max = 100, default = 25, page = PlagueHearts, translation = PlagueHearts_Threshold1,
+}
+
+option PlagueHearts.Threshold2
+{
+    type = integer, min = 1, max = 100, default = 50, page = PlagueHearts, translation = PlagueHearts_Threshold2,
+}
+
+option PlagueHearts.Threshold3
+{
+    type = integer, min = 1, max = 100, default = 75, page = PlagueHearts, translation = PlagueHearts_Threshold3,
+}
+
+option PlagueHearts.Threshold4
+{
+    type = integer, min = 1, max = 100, default = 100, page = PlagueHearts, translation = PlagueHearts_Threshold4,
+}
+
+option PlagueHearts.InfectAt100
+{
+    type = boolean, default = true, page = PlagueHearts, translation = PlagueHearts_InfectAt100,
+}
+
+option PlagueHearts.CureFragments
+{
+    type = integer, min = 1, max = 50, default = 5, page = PlagueHearts, translation = PlagueHearts_CureFragments,
+}
+
+option PlagueHearts.CureNeedsStation
+{
+    type = boolean, default = true, page = PlagueHearts, translation = PlagueHearts_CureNeedsStation,
+}
+
+option PlagueHearts.LabStationsTarget
+{
+    type = integer, min = 0, max = 20, default = 4, page = PlagueHearts, translation = PlagueHearts_LabStationsTarget,
+}
+
+option PlagueHearts.RegenGraceMin
+{
+    type = integer, min = 0, max = 1440, default = 30, page = PlagueHearts, translation = PlagueHearts_RegenGraceMin,
+}
+
+option PlagueHearts.RegenPctPerHour
+{
+    type = double, min = 0.0, max = 100.0, default = 10.0, page = PlagueHearts, translation = PlagueHearts_RegenPctPerHour,
+}
+
+option PlagueHearts.HeartHPPerPlayer
+{
+    type = double, min = 0.0, max = 3.0, default = 0.35, page = PlagueHearts, translation = PlagueHearts_HeartHPPerPlayer,
+}
+
+option PlagueHearts.DissipateMin
+{
+    type = integer, min = 0, max = 1440, default = 20, page = PlagueHearts, translation = PlagueHearts_DissipateMin,
+}
+
+option PlagueHearts.ParticipationWindowMin
+{
+    type = integer, min = 1, max = 1440, default = 60, page = PlagueHearts, translation = PlagueHearts_ParticipationWindowMin,
+}
+
+option PlagueHearts.ExclusionRadius
+{
+    type = integer, min = 0, max = 500, default = 75, page = PlagueHearts, translation = PlagueHearts_ExclusionRadius,
+}
+
+option PlagueHearts.GlobalZombieCap
+{
+    type = integer, min = 0, max = 500, default = 75, page = PlagueHearts, translation = PlagueHearts_GlobalZombieCap,
+}
+
+option PlagueHearts.ZoneZombieCap
+{
+    type = integer, min = 0, max = 200, default = 40, page = PlagueHearts, translation = PlagueHearts_ZoneZombieCap,
+}
+
+option PlagueHearts.SpitRangeMin
+{
+    type = double, min = 0.0, max = 20.0, default = 3.0, page = PlagueHearts, translation = PlagueHearts_SpitRangeMin,
+}
+
+option PlagueHearts.SpitRangeMax
+{
+    type = double, min = 1.0, max = 20.0, default = 10.0, page = PlagueHearts, translation = PlagueHearts_SpitRangeMax,
+}
+
+option PlagueHearts.SpitCooldownS
+{
+    type = double, min = 1.0, max = 120.0, default = 8.0, page = PlagueHearts, translation = PlagueHearts_SpitCooldownS,
+}
+
+option PlagueHearts.SpitDamage
+{
+    type = double, min = 0.0, max = 100.0, default = 8.0, page = PlagueHearts, translation = PlagueHearts_SpitDamage,
+}
+
+option PlagueHearts.AcidPoolRadius
+{
+    type = double, min = 0.0, max = 10.0, default = 2.0, page = PlagueHearts, translation = PlagueHearts_AcidPoolRadius,
+}
+
+option PlagueHearts.AcidPoolSeconds
+{
+    type = integer, min = 0, max = 300, default = 12, page = PlagueHearts, translation = PlagueHearts_AcidPoolSeconds,
+}
+
+option PlagueHearts.AcidPoolDamage
+{
+    type = double, min = 0.0, max = 100.0, default = 4.0, page = PlagueHearts, translation = PlagueHearts_AcidPoolDamage,
+}
+
+option PlagueHearts.BreachChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.25, page = PlagueHearts, translation = PlagueHearts_BreachChance,
+}
+
+option PlagueHearts.Tier1Radius
+{
+    type = integer, min = 5, max = 150, default = 25, page = PlagueHearts, translation = PlagueHearts_Tier1Radius,
+}
+
+option PlagueHearts.Tier1SporeDensity
+{
+    type = double, min = 0.0, max = 10.0, default = 1.0, page = PlagueHearts, translation = PlagueHearts_Tier1SporeDensity,
+}
+
+option PlagueHearts.Tier1FilterDrainMult
+{
+    type = double, min = 0.0, max = 20.0, default = 1.0, page = PlagueHearts, translation = PlagueHearts_Tier1FilterDrainMult,
+}
+
+option PlagueHearts.Tier1PopTarget
+{
+    type = integer, min = 0, max = 100, default = 12, page = PlagueHearts, translation = PlagueHearts_Tier1PopTarget,
+}
+
+option PlagueHearts.Tier1RefillSeconds
+{
+    type = integer, min = 10, max = 600, default = 30, page = PlagueHearts, translation = PlagueHearts_Tier1RefillSeconds,
+}
+
+option PlagueHearts.Tier1SprinterPct
+{
+    type = integer, min = 0, max = 100, default = 0, page = PlagueHearts, translation = PlagueHearts_Tier1SprinterPct,
+}
+
+option PlagueHearts.Tier1ToughnessMult
+{
+    type = double, min = 1.0, max = 3.0, default = 1.0, page = PlagueHearts, translation = PlagueHearts_Tier1ToughnessMult,
+}
+
+option PlagueHearts.Tier1ExtraDamage
+{
+    type = double, min = 0.0, max = 30.0, default = 0.0, page = PlagueHearts, translation = PlagueHearts_Tier1ExtraDamage,
+}
+
+option PlagueHearts.Tier1HeartHP
+{
+    type = integer, min = 10, max = 10000, default = 100, page = PlagueHearts, translation = PlagueHearts_Tier1HeartHP,
+}
+
+option PlagueHearts.Tier1WaveSize
+{
+    type = integer, min = 0, max = 60, default = 6, page = PlagueHearts, translation = PlagueHearts_Tier1WaveSize,
+}
+
+option PlagueHearts.Tier1FragMin
+{
+    type = integer, min = 0, max = 20, default = 1, page = PlagueHearts, translation = PlagueHearts_Tier1FragMin,
+}
+
+option PlagueHearts.Tier1FragMax
+{
+    type = integer, min = 0, max = 20, default = 2, page = PlagueHearts, translation = PlagueHearts_Tier1FragMax,
+}
+
+option PlagueHearts.Tier1SpitterChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0, page = PlagueHearts, translation = PlagueHearts_Tier1SpitterChance,
+}
+
+option PlagueHearts.Tier1ExploderChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0, page = PlagueHearts, translation = PlagueHearts_Tier1ExploderChance,
+}
+
+option PlagueHearts.Tier2Radius
+{
+    type = integer, min = 5, max = 150, default = 40, page = PlagueHearts, translation = PlagueHearts_Tier2Radius,
+}
+
+option PlagueHearts.Tier2SporeDensity
+{
+    type = double, min = 0.0, max = 10.0, default = 1.5, page = PlagueHearts, translation = PlagueHearts_Tier2SporeDensity,
+}
+
+option PlagueHearts.Tier2FilterDrainMult
+{
+    type = double, min = 0.0, max = 20.0, default = 1.2, page = PlagueHearts, translation = PlagueHearts_Tier2FilterDrainMult,
+}
+
+option PlagueHearts.Tier2PopTarget
+{
+    type = integer, min = 0, max = 100, default = 18, page = PlagueHearts, translation = PlagueHearts_Tier2PopTarget,
+}
+
+option PlagueHearts.Tier2RefillSeconds
+{
+    type = integer, min = 10, max = 600, default = 25, page = PlagueHearts, translation = PlagueHearts_Tier2RefillSeconds,
+}
+
+option PlagueHearts.Tier2SprinterPct
+{
+    type = integer, min = 0, max = 100, default = 10, page = PlagueHearts, translation = PlagueHearts_Tier2SprinterPct,
+}
+
+option PlagueHearts.Tier2ToughnessMult
+{
+    type = double, min = 1.0, max = 3.0, default = 1.25, page = PlagueHearts, translation = PlagueHearts_Tier2ToughnessMult,
+}
+
+option PlagueHearts.Tier2ExtraDamage
+{
+    type = double, min = 0.0, max = 30.0, default = 2.0, page = PlagueHearts, translation = PlagueHearts_Tier2ExtraDamage,
+}
+
+option PlagueHearts.Tier2HeartHP
+{
+    type = integer, min = 10, max = 10000, default = 250, page = PlagueHearts, translation = PlagueHearts_Tier2HeartHP,
+}
+
+option PlagueHearts.Tier2WaveSize
+{
+    type = integer, min = 0, max = 60, default = 10, page = PlagueHearts, translation = PlagueHearts_Tier2WaveSize,
+}
+
+option PlagueHearts.Tier2FragMin
+{
+    type = integer, min = 0, max = 20, default = 2, page = PlagueHearts, translation = PlagueHearts_Tier2FragMin,
+}
+
+option PlagueHearts.Tier2FragMax
+{
+    type = integer, min = 0, max = 20, default = 3, page = PlagueHearts, translation = PlagueHearts_Tier2FragMax,
+}
+
+option PlagueHearts.Tier2SpitterChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0667, page = PlagueHearts, translation = PlagueHearts_Tier2SpitterChance,
+}
+
+option PlagueHearts.Tier2ExploderChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0, page = PlagueHearts, translation = PlagueHearts_Tier2ExploderChance,
+}
+
+option PlagueHearts.Tier3Radius
+{
+    type = integer, min = 5, max = 150, default = 60, page = PlagueHearts, translation = PlagueHearts_Tier3Radius,
+}
+
+option PlagueHearts.Tier3SporeDensity
+{
+    type = double, min = 0.0, max = 10.0, default = 2.0, page = PlagueHearts, translation = PlagueHearts_Tier3SporeDensity,
+}
+
+option PlagueHearts.Tier3FilterDrainMult
+{
+    type = double, min = 0.0, max = 20.0, default = 1.3, page = PlagueHearts, translation = PlagueHearts_Tier3FilterDrainMult,
+}
+
+option PlagueHearts.Tier3PopTarget
+{
+    type = integer, min = 0, max = 100, default = 25, page = PlagueHearts, translation = PlagueHearts_Tier3PopTarget,
+}
+
+option PlagueHearts.Tier3RefillSeconds
+{
+    type = integer, min = 10, max = 600, default = 20, page = PlagueHearts, translation = PlagueHearts_Tier3RefillSeconds,
+}
+
+option PlagueHearts.Tier3SprinterPct
+{
+    type = integer, min = 0, max = 100, default = 20, page = PlagueHearts, translation = PlagueHearts_Tier3SprinterPct,
+}
+
+option PlagueHearts.Tier3ToughnessMult
+{
+    type = double, min = 1.0, max = 3.0, default = 1.5, page = PlagueHearts, translation = PlagueHearts_Tier3ToughnessMult,
+}
+
+option PlagueHearts.Tier3ExtraDamage
+{
+    type = double, min = 0.0, max = 30.0, default = 4.0, page = PlagueHearts, translation = PlagueHearts_Tier3ExtraDamage,
+}
+
+option PlagueHearts.Tier3HeartHP
+{
+    type = integer, min = 10, max = 10000, default = 500, page = PlagueHearts, translation = PlagueHearts_Tier3HeartHP,
+}
+
+option PlagueHearts.Tier3WaveSize
+{
+    type = integer, min = 0, max = 60, default = 14, page = PlagueHearts, translation = PlagueHearts_Tier3WaveSize,
+}
+
+option PlagueHearts.Tier3FragMin
+{
+    type = integer, min = 0, max = 20, default = 4, page = PlagueHearts, translation = PlagueHearts_Tier3FragMin,
+}
+
+option PlagueHearts.Tier3FragMax
+{
+    type = integer, min = 0, max = 20, default = 5, page = PlagueHearts, translation = PlagueHearts_Tier3FragMax,
+}
+
+option PlagueHearts.Tier3SpitterChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0625, page = PlagueHearts, translation = PlagueHearts_Tier3SpitterChance,
+}
+
+option PlagueHearts.Tier3ExploderChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.0625, page = PlagueHearts, translation = PlagueHearts_Tier3ExploderChance,
+}

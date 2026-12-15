@@ -1,0 +1,13 @@
+{
+    "Tooltip_PG_BaseTable": "Heart cores are delivered here to upgrade the base. Only inside your safehouse, one per safehouse. It cannot be moved or dismantled.",
+    "Tooltip_PG_GeneticSample": "What is left of a survivor. Only of use to its owner.",
+    "Tooltip_PG_GeneticSample_of": "Genetic sample of %1. It keeps %2 points. Only %1 can use it: right click, Use genetic sample.",
+    "Tooltip_PG_HeartCore": "Core of a plague heart. Take it to the base table to upgrade your safehouse.",
+    "Tooltip_PG_HeartCore_T1": "Tier 1. Core of a plague heart. Take it to the base table to upgrade your safehouse.",
+    "Tooltip_PG_HeartCore_T2": "Tier 2. Core of a plague heart. Take it to the base table to upgrade your safehouse.",
+    "Tooltip_PG_HeartCore_T3": "Tier 3. Core of a plague heart. Take it to the base table to upgrade your safehouse.",
+    "Tooltip_PG_Injection": "Right-click to inject yourself, or right-click somebody next to you. It lasts until death, it has a drawback besides the benefit, and the body may reject it.",
+    "Tooltip_PG_MutatedTissue": "Tissue of a plague heart that never stops changing. Used to make mutations at a laboratory station.",
+    "Tooltip_PG_ProductionStation": "Each in-game day it makes the resources the base has unlocked and leaves them in its container. Needs Production 1. Only inside your safehouse, one for each safehouse. It cannot be moved or dismantled.",
+    "Tooltip_PG_WaterReserve": "A cistern that fills with clean water when it rains. Needs Services 5. Only inside your safehouse, outdoors, one for each safehouse. It cannot be moved or dismantled."
+}

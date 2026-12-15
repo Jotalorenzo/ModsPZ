@@ -1,0 +1,10 @@
+{
+  "Sandbox_ToxicZones": "Toxic Zones",
+  "Sandbox_ToxicZones_MaskMinutes": "Gas mask filter life (real minutes at strength 1)",
+  "Sandbox_ToxicZones_RespiratorMinutes": "Half-mask respirator filter life (real minutes)",
+  "Sandbox_ToxicZones_AirMinutes": "SCBA air life in gas (real minutes)",
+  "Sandbox_ToxicZones_ExposureSeconds": "Seconds to full exposure",
+  "Sandbox_ToxicZones_RecoverySeconds": "Seconds for vision to recover",
+  "Sandbox_ToxicZones_DamagePerSecond": "Unprotected health damage per second",
+  "Sandbox_ToxicZones_MaximumZones": "Maximum fixed zones"
+}

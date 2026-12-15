@@ -1,0 +1,3470 @@
+module BasileDoors3D
+{
+    model door_weathered_planks_carpentry_01_48
+    {
+        mesh = BasileDoors3D/door_weathered_planks_carpentry_01_48,
+        animationsMesh = carpentry_01_48,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_weathered_planks_carpentry_01_49
+    {
+        mesh = BasileDoors3D/door_weathered_planks_carpentry_01_49,
+        animationsMesh = carpentry_01_49,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_weathered_planks_door_w_se
+    {
+        mesh = BasileDoors3D/door_weathered_planks_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_weathered_planks_door_n_sw
+    {
+        mesh = BasileDoors3D/door_weathered_planks_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_brown_planks_door_w_se
+    {
+        mesh = BasileDoors3D/door_brown_planks_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_brown_planks_door_n_sw
+    {
+        mesh = BasileDoors3D/door_brown_planks_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model stall_purple_fixtures_bathroom_01_48
+    {
+        mesh = BasileDoors3D/stall_purple_fixtures_bathroom_01_48,
+        animationsMesh = fixtures_bathroom_01_48,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model stall_purple_fixtures_bathroom_01_49
+    {
+        mesh = BasileDoors3D/stall_purple_fixtures_bathroom_01_49,
+        animationsMesh = fixtures_bathroom_01_49,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model stall_rose_fixtures_bathroom_01_48
+    {
+        mesh = BasileDoors3D/stall_rose_fixtures_bathroom_01_48,
+        animationsMesh = fixtures_bathroom_01_48,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model stall_rose_fixtures_bathroom_01_49
+    {
+        mesh = BasileDoors3D/stall_rose_fixtures_bathroom_01_49,
+        animationsMesh = fixtures_bathroom_01_49,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_blue_metal_door_w_se
+    {
+        mesh = BasileDoors3D/door_blue_metal_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_blue_metal_door_n_sw
+    {
+        mesh = BasileDoors3D/door_blue_metal_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model white_door_w_se
+    {
+        mesh = BasileDoors3D/white_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model white_door_n_sw
+    {
+        mesh = BasileDoors3D/white_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model oak_door_w_se
+    {
+        mesh = BasileDoors3D/oak_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model oak_door_n_sw
+    {
+        mesh = BasileDoors3D/oak_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model walnut_door_w_se
+    {
+        mesh = BasileDoors3D/walnut_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model walnut_door_n_sw
+    {
+        mesh = BasileDoors3D/walnut_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_beige_upper_door_w_se
+    {
+        mesh = BasileDoors3D/glass_beige_upper_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_beige_upper_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_beige_upper_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_vision_door_w_se
+    {
+        mesh = BasileDoors3D/glass_black_vision_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_vision_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_black_vision_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_blue_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_blue_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_blue_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_blue_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model security_keypad_door_w_se
+    {
+        mesh = BasileDoors3D/security_keypad_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model security_keypad_door_n_sw
+    {
+        mesh = BasileDoors3D/security_keypad_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_wood_door_w_se
+    {
+        mesh = BasileDoors3D/glass_wood_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_wood_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_wood_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_full_door_w_se
+    {
+        mesh = BasileDoors3D/glass_black_full_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_full_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_black_full_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_white_door_w_se
+    {
+        mesh = BasileDoors3D/glass_white_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_white_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_white_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_w_se
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_grey_metal_door_w_se
+    {
+        mesh = BasileDoors3D/door_grey_metal_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_grey_metal_door_n_sw
+    {
+        mesh = BasileDoors3D/door_grey_metal_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model cream_door_w_se
+    {
+        mesh = BasileDoors3D/cream_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model cream_door_n_sw
+    {
+        mesh = BasileDoors3D/cream_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_white_vision_door_w_se
+    {
+        mesh = BasileDoors3D/door_white_vision_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_white_vision_door_n_sw
+    {
+        mesh = BasileDoors3D/door_white_vision_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_tan_flush_door_w_se
+    {
+        mesh = BasileDoors3D/door_tan_flush_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_tan_flush_door_n_sw
+    {
+        mesh = BasileDoors3D/door_tan_flush_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_reinforced_native_door_w_se
+    {
+        mesh = BasileDoors3D/door_reinforced_native_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_reinforced_native_door_n_sw
+    {
+        mesh = BasileDoors3D/door_reinforced_native_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_bay_brown_door_w_se
+    {
+        mesh = BasileDoors3D/glass_bay_brown_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_bay_brown_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_bay_brown_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_bay_silver_door_w_se
+    {
+        mesh = BasileDoors3D/glass_bay_silver_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_bay_silver_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_bay_silver_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model blue_door_w_se
+    {
+        mesh = BasileDoors3D/blue_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model blue_door_n_sw
+    {
+        mesh = BasileDoors3D/blue_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_four_door_w_se
+    {
+        mesh = BasileDoors3D/glass_four_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_four_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_four_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_red_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_red_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_red_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_red_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_black_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_black_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_black_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_black_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_short_brown_fixtures_doors_02_18
+    {
+        mesh = BasileDoors3D/door_short_brown_fixtures_doors_02_18,
+        animationsMesh = fixtures_doors_02_18,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_short_brown_fixtures_doors_02_19
+    {
+        mesh = BasileDoors3D/door_short_brown_fixtures_doors_02_19,
+        animationsMesh = fixtures_doors_02_19,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_short_white_fixtures_doors_02_18
+    {
+        mesh = BasileDoors3D/door_short_white_fixtures_doors_02_18,
+        animationsMesh = fixtures_doors_02_18,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_short_white_fixtures_doors_02_19
+    {
+        mesh = BasileDoors3D/door_short_white_fixtures_doors_02_19,
+        animationsMesh = fixtures_doors_02_19,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_short_charcoal_fixtures_doors_02_18
+    {
+        mesh = BasileDoors3D/door_short_charcoal_fixtures_doors_02_18,
+        animationsMesh = fixtures_doors_02_18,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model door_short_charcoal_fixtures_doors_02_19
+    {
+        mesh = BasileDoors3D/door_short_charcoal_fixtures_doors_02_19,
+        animationsMesh = fixtures_doors_02_19,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_right_w
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_right_w,
+        animationsMesh = door_pair_right_w,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_left_n
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_left_n,
+        animationsMesh = door_pair_left_n,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_left_w
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_left_w,
+        animationsMesh = door_pair_left_w,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_left_w_open
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_left_w_open,
+        animationsMesh = door_pair_left_w_open,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_right_n
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_right_n,
+        animationsMesh = door_pair_right_n,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_black_stack_door_pair_right_n_open
+    {
+        mesh = BasileDoors3D/glass_black_stack_door_pair_right_n_open,
+        animationsMesh = door_pair_right_n_open,
+        texture = BasileDoors3D/metal_security,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_right_w
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_right_w,
+        animationsMesh = door_pair_right_w,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_left_n
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_left_n,
+        animationsMesh = door_pair_left_n,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_left_w
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_left_w,
+        animationsMesh = door_pair_left_w,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_left_w_open
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_left_w_open,
+        animationsMesh = door_pair_left_w_open,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_right_n
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_right_n,
+        animationsMesh = door_pair_right_n,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_grey_door_pair_right_n_open
+    {
+        mesh = BasileDoors3D/steel_grey_door_pair_right_n_open,
+        animationsMesh = door_pair_right_n_open,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_right_w
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_right_w,
+        animationsMesh = door_pair_right_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_left_n
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_left_n,
+        animationsMesh = door_pair_left_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_left_w
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_left_w,
+        animationsMesh = door_pair_left_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_left_w_open
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_left_w_open,
+        animationsMesh = door_pair_left_w_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_right_n
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_right_n,
+        animationsMesh = door_pair_right_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_yellow_pair_door_pair_right_n_open
+    {
+        mesh = BasileDoors3D/door_service_yellow_pair_door_pair_right_n_open,
+        animationsMesh = door_pair_right_n_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model gate_black_ornate_fixtures_doors_fences_01_0
+    {
+        mesh = BasileDoors3D/gate_black_ornate_fixtures_doors_fences_01_0,
+        animationsMesh = fixtures_doors_fences_01_0,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_ornate_fixtures_doors_fences_01_1
+    {
+        mesh = BasileDoors3D/gate_black_ornate_fixtures_doors_fences_01_1,
+        animationsMesh = fixtures_doors_fences_01_1,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_carpentry_fixtures_doors_fences_01_4
+    {
+        mesh = BasileDoors3D/gate_carpentry_fixtures_doors_fences_01_4,
+        animationsMesh = fixtures_doors_fences_01_4,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_carpentry_fixtures_doors_fences_01_5
+    {
+        mesh = BasileDoors3D/gate_carpentry_fixtures_doors_fences_01_5,
+        animationsMesh = fixtures_doors_fences_01_5,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_white_solid_fixtures_doors_fences_01_8
+    {
+        mesh = BasileDoors3D/gate_white_solid_fixtures_doors_fences_01_8,
+        animationsMesh = fixtures_doors_fences_01_8,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_white_solid_fixtures_doors_fences_01_9
+    {
+        mesh = BasileDoors3D/gate_white_solid_fixtures_doors_fences_01_9,
+        animationsMesh = fixtures_doors_fences_01_9,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_slot_fixtures_doors_fences_01_12
+    {
+        mesh = BasileDoors3D/gate_brown_slot_fixtures_doors_fences_01_12,
+        animationsMesh = fixtures_doors_fences_01_12,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_slot_fixtures_doors_fences_01_13
+    {
+        mesh = BasileDoors3D/gate_brown_slot_fixtures_doors_fences_01_13,
+        animationsMesh = fixtures_doors_fences_01_13,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_16
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_16,
+        animationsMesh = fixtures_doors_fences_01_16,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_17
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_17,
+        animationsMesh = fixtures_doors_fences_01_17,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_20
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_20,
+        animationsMesh = fixtures_doors_fences_01_20,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_21
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_21,
+        animationsMesh = fixtures_doors_fences_01_21,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_24
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_24,
+        animationsMesh = fixtures_doors_fences_01_24,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_25
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_25,
+        animationsMesh = fixtures_doors_fences_01_25,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_rails_fixtures_doors_fences_01_28
+    {
+        mesh = BasileDoors3D/gate_rust_rails_fixtures_doors_fences_01_28,
+        animationsMesh = fixtures_doors_fences_01_28,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_rails_fixtures_doors_fences_01_29
+    {
+        mesh = BasileDoors3D/gate_rust_rails_fixtures_doors_fences_01_29,
+        animationsMesh = fixtures_doors_fences_01_29,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_33
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_33,
+        animationsMesh = fixtures_doors_fences_01_33,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_34
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_34,
+        animationsMesh = fixtures_doors_fences_01_34,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_40
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_40,
+        animationsMesh = fixtures_doors_fences_01_40,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_black_bars_fixtures_doors_fences_01_43
+    {
+        mesh = BasileDoors3D/gate_black_bars_fixtures_doors_fences_01_43,
+        animationsMesh = fixtures_doors_fences_01_43,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_solid_fixtures_doors_fences_01_49
+    {
+        mesh = BasileDoors3D/gate_brown_solid_fixtures_doors_fences_01_49,
+        animationsMesh = fixtures_doors_fences_01_49,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_solid_fixtures_doors_fences_01_50
+    {
+        mesh = BasileDoors3D/gate_brown_solid_fixtures_doors_fences_01_50,
+        animationsMesh = fixtures_doors_fences_01_50,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_solid_fixtures_doors_fences_01_56
+    {
+        mesh = BasileDoors3D/gate_brown_solid_fixtures_doors_fences_01_56,
+        animationsMesh = fixtures_doors_fences_01_56,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_brown_solid_fixtures_doors_fences_01_59
+    {
+        mesh = BasileDoors3D/gate_brown_solid_fixtures_doors_fences_01_59,
+        animationsMesh = fixtures_doors_fences_01_59,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_65
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_65,
+        animationsMesh = fixtures_doors_fences_01_65,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_66
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_66,
+        animationsMesh = fixtures_doors_fences_01_66,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_72
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_72,
+        animationsMesh = fixtures_doors_fences_01_72,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_75
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_75,
+        animationsMesh = fixtures_doors_fences_01_75,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_81
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_81,
+        animationsMesh = fixtures_doors_fences_01_81,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_82
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_82,
+        animationsMesh = fixtures_doors_fences_01_82,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_88
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_88,
+        animationsMesh = fixtures_doors_fences_01_88,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_rust_bars_fixtures_doors_fences_01_91
+    {
+        mesh = BasileDoors3D/gate_rust_bars_fixtures_doors_fences_01_91,
+        animationsMesh = fixtures_doors_fences_01_91,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_yellow_solid_fixtures_doors_fences_01_97
+    {
+        mesh = BasileDoors3D/gate_yellow_solid_fixtures_doors_fences_01_97,
+        animationsMesh = fixtures_doors_fences_01_97,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_yellow_solid_fixtures_doors_fences_01_98
+    {
+        mesh = BasileDoors3D/gate_yellow_solid_fixtures_doors_fences_01_98,
+        animationsMesh = fixtures_doors_fences_01_98,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_yellow_solid_fixtures_doors_fences_01_104
+    {
+        mesh = BasileDoors3D/gate_yellow_solid_fixtures_doors_fences_01_104,
+        animationsMesh = fixtures_doors_fences_01_104,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_yellow_solid_fixtures_doors_fences_01_107
+    {
+        mesh = BasileDoors3D/gate_yellow_solid_fixtures_doors_fences_01_107,
+        animationsMesh = fixtures_doors_fences_01_107,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_green_rails_fixtures_doors_fences_01_65_post
+    {
+        mesh = BasileDoors3D/gate_green_rails_fixtures_doors_fences_01_65_post,
+        animationsMesh = fixtures_doors_fences_01_65,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_green_rails_fixtures_doors_fences_01_66_post
+    {
+        mesh = BasileDoors3D/gate_green_rails_fixtures_doors_fences_01_66_post,
+        animationsMesh = fixtures_doors_fences_01_66,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_green_rails_fixtures_doors_fences_01_72
+    {
+        mesh = BasileDoors3D/gate_green_rails_fixtures_doors_fences_01_72,
+        animationsMesh = fixtures_doors_fences_01_72,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_green_rails_fixtures_doors_fences_01_75
+    {
+        mesh = BasileDoors3D/gate_green_rails_fixtures_doors_fences_01_75,
+        animationsMesh = fixtures_doors_fences_01_75,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_128
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_128,
+        animationsMesh = fixtures_doors_fences_01_128,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model chain_galvanized_fixtures_doors_fences_01_129
+    {
+        mesh = BasileDoors3D/chain_galvanized_fixtures_doors_fences_01_129,
+        animationsMesh = fixtures_doors_fences_01_129,
+        texture = BasileDoors3D/gates,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_lightgrey_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_lightgrey_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_lightgrey_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_lightgrey_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_lightgrey_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_right_w
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_right_w,
+        animationsMesh = door_pair_right_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_left_n
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_left_n,
+        animationsMesh = door_pair_left_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_left_w
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_left_w,
+        animationsMesh = door_pair_left_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_left_w_open
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_left_w_open,
+        animationsMesh = door_pair_left_w_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_right_n
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_right_n,
+        animationsMesh = door_pair_right_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_white_door_pair_right_n_open
+    {
+        mesh = BasileDoors3D/door_church_white_door_pair_right_n_open,
+        animationsMesh = door_pair_right_n_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_right_w
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_right_w,
+        animationsMesh = door_pair_right_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_left_n
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_left_n,
+        animationsMesh = door_pair_left_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_left_w
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_left_w,
+        animationsMesh = door_pair_left_w,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_left_w_open
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_left_w_open,
+        animationsMesh = door_pair_left_w_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_right_n
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_right_n,
+        animationsMesh = door_pair_right_n,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_church_brown_door_pair_right_n_open
+    {
+        mesh = BasileDoors3D/door_church_brown_door_pair_right_n_open,
+        animationsMesh = door_pair_right_n_open,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model prison_bars_door_w_se
+    {
+        mesh = BasileDoors3D/prison_bars_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model prison_bars_door_n_sw
+    {
+        mesh = BasileDoors3D/prison_bars_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_blue_upper_door_w_se
+    {
+        mesh = BasileDoors3D/glass_blue_upper_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_blue_upper_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_blue_upper_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_orange_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_orange_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_orange_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_orange_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_wood_stack_door_w_se
+    {
+        mesh = BasileDoors3D/glass_wood_stack_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_wood_stack_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_wood_stack_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_green_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_green_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_green_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_green_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_spiffos_wood_door_w_se
+    {
+        mesh = BasileDoors3D/door_spiffos_wood_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_spiffos_wood_door_n_sw
+    {
+        mesh = BasileDoors3D/door_spiffos_wood_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_rust_door_w_se
+    {
+        mesh = BasileDoors3D/door_service_rust_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model door_service_rust_door_n_sw
+    {
+        mesh = BasileDoors3D/door_service_rust_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_blue_stack_door_w_se
+    {
+        mesh = BasileDoors3D/glass_blue_stack_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_blue_stack_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_blue_stack_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_red_stack_door_w_se
+    {
+        mesh = BasileDoors3D/glass_red_stack_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_red_stack_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_red_stack_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_cream_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_cream_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_cream_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_cream_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_cream_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_green_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_green_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_green_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_green_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_green_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_darkgrey_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_darkgrey_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_darkgrey_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_darkgrey_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_darkgrey_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_red_windows_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_red_windows_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_red_windows_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_red_windows_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_red_windows_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_0_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_0_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_0_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_0_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_0_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_1_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_1_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_1_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_1_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_1_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_2_closed
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_2_closed.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_2_closed
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_2_closed,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_2_closed,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_0_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_0_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_1_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_1_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_w_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_w_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_w_2_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_w_2_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_w_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_0_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_0_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_0_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_0_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_0_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_1_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_1_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_1_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_1_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_1_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    animationsMesh garage_native_grey_windows_garage_n_2_open
+    {
+        meshFile = BasileDoors3D/garage_native_grey_windows_garage_n_2_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    model garage_native_grey_windows_garage_n_2_open
+    {
+        mesh = BasileDoors3D/garage_native_grey_windows_garage_n_2_open,
+        animationsMesh = BasileDoors3D.garage_native_grey_windows_garage_n_2_open,
+        texture = BasileDoors3D/BD3D_native_garages,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model gate_log_solid_door_w_se_gate
+    {
+        mesh = BasileDoors3D/gate_log_solid_door_w_se_gate,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model gate_log_solid_door_n_sw_gate
+    {
+        mesh = BasileDoors3D/gate_log_solid_door_n_sw_gate,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model gate_log_rails_fixtures_doors_fences_01_65
+    {
+        mesh = BasileDoors3D/gate_log_rails_fixtures_doors_fences_01_65,
+        animationsMesh = fixtures_doors_fences_01_65,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_log_rails_fixtures_doors_fences_01_66
+    {
+        mesh = BasileDoors3D/gate_log_rails_fixtures_doors_fences_01_66,
+        animationsMesh = fixtures_doors_fences_01_66,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_log_rails_fixtures_doors_fences_01_72
+    {
+        mesh = BasileDoors3D/gate_log_rails_fixtures_doors_fences_01_72,
+        animationsMesh = fixtures_doors_fences_01_72,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model gate_log_rails_fixtures_doors_fences_01_75
+    {
+        mesh = BasileDoors3D/gate_log_rails_fixtures_doors_fences_01_75,
+        animationsMesh = fixtures_doors_fences_01_75,
+        texture = BasileDoors3D/BD3D_native_finishes,
+        shader = door,
+        static = false,
+        scale = 0.6666666666666666,
+        undoCoreScale = false,
+    }
+
+    model mahogany_door_w_se
+    {
+        mesh = BasileDoors3D/mahogany_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model mahogany_door_n_sw
+    {
+        mesh = BasileDoors3D/mahogany_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model brown_flush_door_w_se
+    {
+        mesh = BasileDoors3D/brown_flush_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model brown_flush_door_n_sw
+    {
+        mesh = BasileDoors3D/brown_flush_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model dark_flush_door_w_se
+    {
+        mesh = BasileDoors3D/dark_flush_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model dark_flush_door_n_sw
+    {
+        mesh = BasileDoors3D/dark_flush_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/wood,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_aluminium_door_w_se
+    {
+        mesh = BasileDoors3D/glass_aluminium_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_aluminium_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_aluminium_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_vision_door_w_se
+    {
+        mesh = BasileDoors3D/glass_vision_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_vision_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_vision_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_beige_door_w_se
+    {
+        mesh = BasileDoors3D/glass_beige_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_beige_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_beige_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_stack_door_w_se
+    {
+        mesh = BasileDoors3D/glass_stack_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_stack_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_stack_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_red_door_w_se
+    {
+        mesh = BasileDoors3D/glass_red_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model glass_red_door_n_sw
+    {
+        mesh = BasileDoors3D/glass_red_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/glass_glazed,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_green_door_w_se
+    {
+        mesh = BasileDoors3D/steel_green_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_green_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_green_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_beige_door_w_se
+    {
+        mesh = BasileDoors3D/steel_beige_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_beige_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_beige_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_red_door_w_se
+    {
+        mesh = BasileDoors3D/steel_red_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_red_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_red_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_black_door_w_se
+    {
+        mesh = BasileDoors3D/steel_black_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_black_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_black_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_blue_door_w_se
+    {
+        mesh = BasileDoors3D/steel_blue_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_blue_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_blue_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_white_door_w_se
+    {
+        mesh = BasileDoors3D/steel_white_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_white_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_white_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_secure_door_w_se
+    {
+        mesh = BasileDoors3D/steel_secure_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/metal_grilled,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model steel_secure_door_n_sw
+    {
+        mesh = BasileDoors3D/steel_secure_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/metal_grilled,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_white_door_w_se
+    {
+        mesh = BasileDoors3D/garage_white_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_white_door_n_sw
+    {
+        mesh = BasileDoors3D/garage_white_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_grey_door_w_se
+    {
+        mesh = BasileDoors3D/garage_grey_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_grey_door_n_sw
+    {
+        mesh = BasileDoors3D/garage_grey_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_blue_door_w_se
+    {
+        mesh = BasileDoors3D/garage_blue_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model garage_blue_door_n_sw
+    {
+        mesh = BasileDoors3D/garage_blue_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model church_door_w_se
+    {
+        mesh = BasileDoors3D/church_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model church_door_n_sw
+    {
+        mesh = BasileDoors3D/church_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model carpentry_door_w_se
+    {
+        mesh = BasileDoors3D/carpentry_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model carpentry_door_n_sw
+    {
+        mesh = BasileDoors3D/carpentry_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model barn_door_w_se
+    {
+        mesh = BasileDoors3D/barn_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model barn_door_n_sw
+    {
+        mesh = BasileDoors3D/barn_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model rustic_door_w_se
+    {
+        mesh = BasileDoors3D/rustic_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model rustic_door_n_sw
+    {
+        mesh = BasileDoors3D/rustic_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model stall_door_w_se
+    {
+        mesh = BasileDoors3D/stall_door_w_se,
+        animationsMesh = door_w_se,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+
+    model stall_door_n_sw
+    {
+        mesh = BasileDoors3D/stall_door_n_sw,
+        animationsMesh = door_n_sw,
+        texture = BasileDoors3D/special,
+        shader = door,
+        static = false,
+        scale = 1,
+        undoCoreScale = false,
+    }
+}

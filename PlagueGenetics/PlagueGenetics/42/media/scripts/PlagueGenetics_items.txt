@@ -1,0 +1,31 @@
+/* DisplayName is what a dedicated server uses: it does not load the texts of mods, and the game gives weight 0 to an item
+   whose name is its own id. Players read ItemName.json instead. */
+module PlagueGenetics
+{
+    imports
+    {
+        Base
+    }
+
+    item HeartCore
+    {
+        DisplayName = Plague Heart Core,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 5.0,
+        Icon = PlagueHeartCore,
+        Tooltip = Tooltip_PG_HeartCore,
+        WorldStaticModel = Base.AnimalBrain,
+    }
+
+    item MutatedTissue
+    {
+        DisplayName = Mutated Tissue,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = PlagueMutatedTissue,
+        Tooltip = Tooltip_PG_MutatedTissue,
+        WorldStaticModel = Base.MincedMeat_Ground,
+    }
+}

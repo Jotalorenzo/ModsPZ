@@ -1,0 +1,124 @@
+module Base
+{
+    /* Shelf Contents 3D: closed look of skill books and magazines whose ground model is open. */
+    model ShelfContents3D_Closed_Book12_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/Book12,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_Book13_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/Book13,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_Book14_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/Book14,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookBlue_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookBlue_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookBrown_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookBrown_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookDarkCyan_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookDarkCyan_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookDarkPurple_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/Book12,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookGreen_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookGreen_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookGrey_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookGrey_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookLightBlue_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookLightBlue_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookLightGreen_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookLightGreen_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookPurple_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookPurple_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookRedPink_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookRedPink_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookYellowBrown_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookYellowBrown_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_BookYellow_Ground
+    {
+        mesh = WorldItems/BookClosedNew,
+        texture = WorldItems/BookYellow_New,
+        scale = 0.125,
+    }
+    model ShelfContents3D_Closed_ComicBookGround
+    {
+        mesh = WorldItems/Magazine,
+        texture = WorldItems/ComicBook_01,
+        scale = 0.4,
+    }
+    model ShelfContents3D_Closed_HottieZGround
+    {
+        mesh = WorldItems/Magazine,
+        texture = WorldItems/MagazineNudie1,
+        scale = 0.4,
+    }
+    model ShelfContents3D_Closed_HottieZGround2
+    {
+        mesh = WorldItems/Magazine,
+        texture = WorldItems/MagazineNudie1_Male,
+        scale = 0.4,
+    }
+    model ShelfContents3D_Closed_MagazineGround
+    {
+        mesh = WorldItems/Magazine,
+        texture = WorldItems/Magazine,
+        scale = 0.4,
+    }
+    model ShelfContents3D_Closed_MagazineOpenGround
+    {
+        mesh = WorldItems/Magazine,
+        texture = WorldItems/Magazine,
+        scale = 0.4,
+    }
+}

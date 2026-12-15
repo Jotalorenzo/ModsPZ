@@ -1,0 +1,12 @@
+name=Project Viewpoint - 3D Doors, Gates & Garages
+id=BasileDoors3D
+author=Basile
+description=Native-style 3D doors, wire-mesh gates, timber and rail farm gates, and sectional or roller garage doors. Distinct native finishes, real garage windows and full-height clear-glass bay doors with slim frames. Client-side visual replacements preserve native gameplay.
+modversion=0.2.8
+versionMin=42.21
+versionMax=42.23
+require=\ZombieBuddy,\Viewpoint
+loadModAfter=ZombieBuddy,Viewpoint,ViewpointDoor,VisibleDoorDamagebyYurik
+javaJarFile=media/java/client/BasileDoors3D.jar
+javaPkgName=basile.doors3d
+ZBVersionMin=2.3.4

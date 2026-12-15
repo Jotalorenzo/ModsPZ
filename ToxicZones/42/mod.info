@@ -1,0 +1,12 @@
+name=Toxic Zones
+id=ToxicZones
+description=Admin-placed fixed toxic areas, native mask/filter and SCBA protection, exposure blur and yellow-green gas haze. Viewpoint compatible. Support: https://discord.gg/sHYtd2RUpb
+modversion=0.1.26
+versionMin=42.21
+versionMax=42.23
+require=\ZombieBuddy
+loadModAfter=Viewpoint,isometricnomore,KATTAJ1_Military,[J&G] Trauma Responder Uniform
+javaJarFile=media/java/client/ToxicZones.jar
+javaPkgName=toxiczone
+ZBVersionMin=2.3.0
+ZBVersionMax=2.3.4

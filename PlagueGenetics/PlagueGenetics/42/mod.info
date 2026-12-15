@@ -1,0 +1,8 @@
+name=Genética de Plaga
+id=PlagueGenetics
+author=hepha
+description=Árboles de mejoras, mutaciones y laboratorio genético para Corazones de Plaga.
+require=\PlagueHearts
+poster=poster.png
+modversion=0.1.0
+versionMin=42.20

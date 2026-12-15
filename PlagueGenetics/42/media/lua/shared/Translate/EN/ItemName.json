@@ -1,0 +1,12 @@
+{
+    "PlagueGenetics.GeneticSample": "Genetic Sample",
+    "PlagueGenetics.HeartCore": "Plague Heart Core",
+    "PlagueGenetics.MutatedTissue": "Mutated Tissue",
+    "PlagueGenetics.Injection_mut_muscle": "Injection: Mutated Muscle",
+    "PlagueGenetics.Injection_mut_heart": "Injection: Racing Heart",
+    "PlagueGenetics.Injection_mut_skin": "Injection: Hardened Skin",
+    "PlagueGenetics.Injection_mut_blood": "Injection: Thick Blood",
+    "PlagueGenetics.Injection_mut_eyes": "Injection: Plague Eyes",
+    "PlagueGenetics.Injection_mut_lungs": "Injection: Hive Lungs",
+    "PlagueGenetics.Injection_mut_metabolism": "Injection: Voracious Metabolism"
+}

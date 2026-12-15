@@ -1,0 +1,17 @@
+name=Viewpoint: First Person Camera Fix
+id=Viewpoint-First-Person-Camera-Fix
+description=Client-side first-person camera, head/face equipment and rear-backpack visibility fix for Viewpoint 0.1.7 and PZ 42.22. Preserves neck scarves, reflections and remote players. Automatic fixed profile; first-person base FOV capped at 115.
+modversion=0.6.7
+versionMin=42.22
+versionMax=42.23
+require=\ZombieBuddy,\Viewpoint
+ZBVersionMin=2.3.0
+javaJarFile=media/java/client/Viewpoint-First-Person-Camera-Fix.jar
+javaPkgName=viewpoint_first_person_camera_fix
+
+
+
+
+poster=poster.png
+
+icon=icon.png

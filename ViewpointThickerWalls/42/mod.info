@@ -1,0 +1,12 @@
+name=Viewpoint - Thicker Walls
+id=ViewpointThickerWalls
+author=Temasik
+description=Adds adjustable visual thickness to walls, window and door reveals, and garage frames in Project Viewpoint.
+require=\Viewpoint,\ZombieBuddy
+loadModAfter=\Viewpoint
+versionMin=42.22
+versionMax=42.23
+modversion=0.4.39
+javaJarFile=media/java/client/ViewpointThickerWalls.jar
+javaPkgName=temasik.thickerwalls
+ZBVersionMin=2.3.0

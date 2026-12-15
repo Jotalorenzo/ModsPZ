@@ -1,0 +1,28 @@
+module Base
+{
+    sound PlagueHeartAmbient
+    {
+        category = Ambient,
+        clip { file = media/sound/PlagueHeartAmbient.wav, distanceMax = 100, volume = 0.5, }
+    }
+    sound PlagueHeartHit
+    {
+        category = Object,
+        clip { file = media/sound/PlagueHeartHit.wav, distanceMax = 20, }
+    }
+    sound PlagueHeartScream
+    {
+        category = Zombie,
+        clip { file = media/sound/PlagueHeartScream.wav, distanceMax = 120, }
+    }
+    sound PlagueSpit
+    {
+        category = Zombie,
+        clip { file = media/sound/PlagueSpit.wav, distanceMax = 25, }
+    }
+    sound PlagueBurst
+    {
+        category = Zombie,
+        clip { file = media/sound/PlagueBurst.wav, distanceMax = 40, }
+    }
+}

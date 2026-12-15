@@ -1,0 +1,12 @@
+{
+    "PlagueGenetics.GeneticSample": "Muestra genética",
+    "PlagueGenetics.HeartCore": "Núcleo de corazón",
+    "PlagueGenetics.MutatedTissue": "Tejido mutado",
+    "PlagueGenetics.Injection_mut_muscle": "Inyección: Músculo mutado",
+    "PlagueGenetics.Injection_mut_heart": "Inyección: Corazón acelerado",
+    "PlagueGenetics.Injection_mut_skin": "Inyección: Piel endurecida",
+    "PlagueGenetics.Injection_mut_blood": "Inyección: Sangre espesa",
+    "PlagueGenetics.Injection_mut_eyes": "Inyección: Ojos de plaga",
+    "PlagueGenetics.Injection_mut_lungs": "Inyección: Pulmones de colmena",
+    "PlagueGenetics.Injection_mut_metabolism": "Inyección: Metabolismo voraz"
+}

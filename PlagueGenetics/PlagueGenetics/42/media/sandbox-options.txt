@@ -1,0 +1,646 @@
+VERSION = 1,
+
+option PlagueGenetics.PointsMultiplier
+{
+    type = double, min = 0.0, max = 20.0, default = 1.0, page = PlagueGenetics, translation = PlagueGenetics_PointsMultiplier,
+}
+
+option PlagueGenetics.ParticipantPointsT1
+{
+    type = integer, min = 0, max = 100, default = 2, page = PlagueGenetics, translation = PlagueGenetics_ParticipantPointsT1,
+}
+
+option PlagueGenetics.ParticipantPointsT2
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_ParticipantPointsT2,
+}
+
+option PlagueGenetics.ParticipantPointsT3
+{
+    type = integer, min = 0, max = 100, default = 8, page = PlagueGenetics, translation = PlagueGenetics_ParticipantPointsT3,
+}
+
+option PlagueGenetics.HalfShareFraction
+{
+    type = double, min = 0.0, max = 1.0, default = 0.5, page = PlagueGenetics, translation = PlagueGenetics_HalfShareFraction,
+}
+
+option PlagueGenetics.CorePointsT1
+{
+    type = integer, min = 0, max = 100, default = 2, page = PlagueGenetics, translation = PlagueGenetics_CorePointsT1,
+}
+
+option PlagueGenetics.CorePointsT2
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_CorePointsT2,
+}
+
+option PlagueGenetics.CorePointsT3
+{
+    type = integer, min = 0, max = 100, default = 10, page = PlagueGenetics, translation = PlagueGenetics_CorePointsT3,
+}
+
+option PlagueGenetics.CoreWeight
+{
+    type = double, min = 0.1, max = 50.0, default = 5.0, page = PlagueGenetics, translation = PlagueGenetics_CoreWeight,
+}
+
+option PlagueGenetics.TissuePerTierT1
+{
+    type = integer, min = 0, max = 20, default = 0, page = PlagueGenetics, translation = PlagueGenetics_TissuePerTierT1,
+}
+
+option PlagueGenetics.TissuePerTierT2
+{
+    type = integer, min = 0, max = 20, default = 1, page = PlagueGenetics, translation = PlagueGenetics_TissuePerTierT2,
+}
+
+option PlagueGenetics.TissuePerTierT3
+{
+    type = integer, min = 0, max = 20, default = 2, page = PlagueGenetics, translation = PlagueGenetics_TissuePerTierT3,
+}
+
+option PlagueGenetics.LevelCost1
+{
+    type = integer, min = 0, max = 100, default = 1, page = PlagueGenetics, translation = PlagueGenetics_LevelCost1,
+}
+
+option PlagueGenetics.LevelCost2
+{
+    type = integer, min = 0, max = 100, default = 2, page = PlagueGenetics, translation = PlagueGenetics_LevelCost2,
+}
+
+option PlagueGenetics.LevelCost3
+{
+    type = integer, min = 0, max = 100, default = 3, page = PlagueGenetics, translation = PlagueGenetics_LevelCost3,
+}
+
+option PlagueGenetics.LevelCost4
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_LevelCost4,
+}
+
+option PlagueGenetics.LevelCost5
+{
+    type = integer, min = 0, max = 100, default = 5, page = PlagueGenetics, translation = PlagueGenetics_LevelCost5,
+}
+
+option PlagueGenetics.LevelTierReq1
+{
+    type = integer, min = 0, max = 3, default = 0, page = PlagueGenetics, translation = PlagueGenetics_LevelTierReq1,
+}
+
+option PlagueGenetics.LevelTierReq2
+{
+    type = integer, min = 0, max = 3, default = 0, page = PlagueGenetics, translation = PlagueGenetics_LevelTierReq2,
+}
+
+option PlagueGenetics.LevelTierReq3
+{
+    type = integer, min = 0, max = 3, default = 2, page = PlagueGenetics, translation = PlagueGenetics_LevelTierReq3,
+}
+
+option PlagueGenetics.LevelTierReq4
+{
+    type = integer, min = 0, max = 3, default = 3, page = PlagueGenetics, translation = PlagueGenetics_LevelTierReq4,
+}
+
+option PlagueGenetics.LevelTierReq5
+{
+    type = integer, min = 0, max = 3, default = 3, page = PlagueGenetics, translation = PlagueGenetics_LevelTierReq5,
+}
+
+option PlagueGenetics.MutationFragments
+{
+    type = integer, min = 0, max = 50, default = 3, page = PlagueGenetics, translation = PlagueGenetics_MutationFragments,
+}
+
+option PlagueGenetics.MutationTissue
+{
+    type = integer, min = 0, max = 50, default = 1, page = PlagueGenetics, translation = PlagueGenetics_MutationTissue,
+}
+
+option PlagueGenetics.MaxMutations
+{
+    type = integer, min = 0, max = 7, default = 3, page = PlagueGenetics, translation = PlagueGenetics_MaxMutations,
+}
+
+option PlagueGenetics.RejectionChance
+{
+    type = double, min = 0.0, max = 1.0, default = 0.15, page = PlagueGenetics, translation = PlagueGenetics_RejectionChance,
+}
+
+option PlagueGenetics.RejectionSicknessDays
+{
+    type = double, min = 0.0, max = 30.0, default = 1.0, page = PlagueGenetics, translation = PlagueGenetics_RejectionSicknessDays,
+}
+
+option PlagueGenetics.LegacyFraction
+{
+    type = double, min = 0.0, max = 1.0, default = 0.5, page = PlagueGenetics, translation = PlagueGenetics_LegacyFraction,
+}
+
+option PlagueGenetics.MutationPointValue
+{
+    type = integer, min = 0, max = 100, default = 8, page = PlagueGenetics, translation = PlagueGenetics_MutationPointValue,
+}
+
+option PlagueGenetics.LegacyRespawnRadius
+{
+    type = integer, min = 10, max = 200, default = 40, page = PlagueGenetics, translation = PlagueGenetics_LegacyRespawnRadius,
+}
+
+option PlagueGenetics.SuperiorToughnessMult
+{
+    type = double, min = 1.0, max = 10.0, default = 1.5, page = PlagueGenetics, translation = PlagueGenetics_SuperiorToughnessMult,
+}
+
+option PlagueGenetics.SuperiorDamageMult
+{
+    type = double, min = 1.0, max = 10.0, default = 1.25, page = PlagueGenetics, translation = PlagueGenetics_SuperiorDamageMult,
+}
+
+option PlagueGenetics.BaseRadius
+{
+    type = integer, min = 5, max = 200, default = 40, page = PlagueGenetics, translation = PlagueGenetics_BaseRadius,
+}
+
+option PlagueGenetics.ProductionCap
+{
+    type = integer, min = 1, max = 1000, default = 100, page = PlagueGenetics, translation = PlagueGenetics_ProductionCap,
+}
+
+option PlagueGenetics.RadarRadius1
+{
+    type = integer, min = 0, max = 20000, default = 500, page = PlagueGenetics, translation = PlagueGenetics_RadarRadius1,
+}
+
+option PlagueGenetics.RadarRadius2
+{
+    type = integer, min = 0, max = 20000, default = 1000, page = PlagueGenetics, translation = PlagueGenetics_RadarRadius2,
+}
+
+option PlagueGenetics.InjectRange
+{
+    type = double, min = 1.0, max = 10.0, default = 2.0, page = PlagueGenetics, translation = PlagueGenetics_InjectRange,
+}
+
+option PlagueGenetics.LabRange
+{
+    type = double, min = 1.0, max = 20.0, default = 3.0, page = PlagueGenetics, translation = PlagueGenetics_LabRange,
+}
+
+option PlagueGenetics.InstinctRadius
+{
+    type = integer, min = 0, max = 50, default = 15, page = PlagueGenetics, translation = PlagueGenetics_InstinctRadius,
+}
+
+option PlagueGenetics.SensePlagueRadius
+{
+    type = integer, min = 0, max = 20000, default = 300, page = PlagueGenetics, translation = PlagueGenetics_SensePlagueRadius,
+}
+
+option PlagueGenetics.SensePlagueJitter
+{
+    type = integer, min = 0, max = 500, default = 40, page = PlagueGenetics, translation = PlagueGenetics_SensePlagueJitter,
+}
+
+option PlagueGenetics.LogSize
+{
+    type = integer, min = 0, max = 500, default = 50, page = PlagueGenetics, translation = PlagueGenetics_LogSize,
+}
+
+option PlagueGenetics.ResLungs1
+{
+    type = integer, min = 0, max = 100, default = 15, page = PlagueGenetics, translation = PlagueGenetics_ResLungs1,
+}
+
+option PlagueGenetics.ResFilters
+{
+    type = integer, min = 0, max = 100, default = 25, page = PlagueGenetics, translation = PlagueGenetics_ResFilters,
+}
+
+option PlagueGenetics.ResSkin
+{
+    type = integer, min = 0, max = 100, default = 20, page = PlagueGenetics, translation = PlagueGenetics_ResSkin,
+}
+
+option PlagueGenetics.ResLungs2
+{
+    type = integer, min = 0, max = 100, default = 30, page = PlagueGenetics, translation = PlagueGenetics_ResLungs2,
+}
+
+option PlagueGenetics.ResDecon
+{
+    type = integer, min = 0, max = 1000, default = 100, page = PlagueGenetics, translation = PlagueGenetics_ResDecon,
+}
+
+option PlagueGenetics.BodyWind
+{
+    type = integer, min = 0, max = 500, default = 10, page = PlagueGenetics, translation = PlagueGenetics_BodyWind,
+}
+
+option PlagueGenetics.BodyCarry1
+{
+    type = integer, min = 0, max = 50, default = 2, page = PlagueGenetics, translation = PlagueGenetics_BodyCarry1,
+}
+
+option PlagueGenetics.BodyCarry2
+{
+    type = integer, min = 0, max = 50, default = 2, page = PlagueGenetics, translation = PlagueGenetics_BodyCarry2,
+}
+
+option PlagueGenetics.CraftForager
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_CraftForager,
+}
+
+option PlagueGenetics.CraftArtisan1
+{
+    type = integer, min = 0, max = 100, default = 10, page = PlagueGenetics, translation = PlagueGenetics_CraftArtisan1,
+}
+
+option PlagueGenetics.CraftHands
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_CraftHands,
+}
+
+option PlagueGenetics.CraftArtisan2
+{
+    type = integer, min = 0, max = 100, default = 20, page = PlagueGenetics, translation = PlagueGenetics_CraftArtisan2,
+}
+
+option PlagueGenetics.CraftMaster
+{
+    type = integer, min = 0, max = 100, default = 30, page = PlagueGenetics, translation = PlagueGenetics_CraftMaster,
+}
+
+option PlagueGenetics.CraftMasterSpeed
+{
+    type = integer, min = 0, max = 500, default = 20, page = PlagueGenetics, translation = PlagueGenetics_CraftMasterSpeed,
+}
+
+option PlagueGenetics.ComSpecialty1
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_ComSpecialty1,
+}
+
+option PlagueGenetics.ComHeart1
+{
+    type = integer, min = 0, max = 500, default = 15, page = PlagueGenetics, translation = PlagueGenetics_ComHeart1,
+}
+
+option PlagueGenetics.ComSpecialty2
+{
+    type = integer, min = 0, max = 500, default = 10, page = PlagueGenetics, translation = PlagueGenetics_ComSpecialty2,
+}
+
+option PlagueGenetics.ComHeart2
+{
+    type = integer, min = 0, max = 500, default = 30, page = PlagueGenetics, translation = PlagueGenetics_ComHeart2,
+}
+
+option PlagueGenetics.ComSpecialty3
+{
+    type = integer, min = 0, max = 500, default = 20, page = PlagueGenetics, translation = PlagueGenetics_ComSpecialty3,
+}
+
+option PlagueGenetics.ComSpecialty3Wear
+{
+    type = integer, min = 0, max = 100, default = 25, page = PlagueGenetics, translation = PlagueGenetics_ComSpecialty3Wear,
+}
+
+option PlagueGenetics.SurHeal
+{
+    type = integer, min = 0, max = 500, default = 15, page = PlagueGenetics, translation = PlagueGenetics_SurHeal,
+}
+
+option PlagueGenetics.SurStomach
+{
+    type = integer, min = 0, max = 100, default = 15, page = PlagueGenetics, translation = PlagueGenetics_SurStomach,
+}
+
+option PlagueGenetics.SurHide
+{
+    type = integer, min = 0, max = 500, default = 25, page = PlagueGenetics, translation = PlagueGenetics_SurHide,
+}
+
+option PlagueGenetics.SurDefenses
+{
+    type = integer, min = 0, max = 100, default = 50, page = PlagueGenetics, translation = PlagueGenetics_SurDefenses,
+}
+
+option PlagueGenetics.SurDefensesFood
+{
+    type = integer, min = 0, max = 100, default = 50, page = PlagueGenetics, translation = PlagueGenetics_SurDefensesFood,
+}
+
+option PlagueGenetics.SurMedic
+{
+    type = integer, min = 0, max = 500, default = 25, page = PlagueGenetics, translation = PlagueGenetics_SurMedic,
+}
+
+option PlagueGenetics.SurMedicXp
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_SurMedicXp,
+}
+
+option PlagueGenetics.Crops1
+{
+    type = integer, min = 0, max = 500, default = 15, page = PlagueGenetics, translation = PlagueGenetics_Crops1,
+}
+
+option PlagueGenetics.Crops2
+{
+    type = integer, min = 0, max = 500, default = 20, page = PlagueGenetics, translation = PlagueGenetics_Crops2,
+}
+
+option PlagueGenetics.Crops3
+{
+    type = integer, min = 0, max = 500, default = 30, page = PlagueGenetics, translation = PlagueGenetics_Crops3,
+}
+
+option PlagueGenetics.Crops4
+{
+    type = integer, min = 0, max = 500, default = 40, page = PlagueGenetics, translation = PlagueGenetics_Crops4,
+}
+
+option PlagueGenetics.Production1
+{
+    type = integer, min = 0, max = 100, default = 1, page = PlagueGenetics, translation = PlagueGenetics_Production1,
+}
+
+option PlagueGenetics.Production1Firewood
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_Production1Firewood,
+}
+
+option PlagueGenetics.Production2
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_Production2,
+}
+
+option PlagueGenetics.Production3
+{
+    type = integer, min = 0, max = 100, default = 4, page = PlagueGenetics, translation = PlagueGenetics_Production3,
+}
+
+option PlagueGenetics.Production3Thread
+{
+    type = integer, min = 0, max = 100, default = 1, page = PlagueGenetics, translation = PlagueGenetics_Production3Thread,
+}
+
+option PlagueGenetics.Production4
+{
+    type = integer, min = 0, max = 1000, default = 50, page = PlagueGenetics, translation = PlagueGenetics_Production4,
+}
+
+option PlagueGenetics.Production5
+{
+    type = integer, min = 0, max = 1000, default = 100, page = PlagueGenetics, translation = PlagueGenetics_Production5,
+}
+
+option PlagueGenetics.Production5Parts
+{
+    type = integer, min = 0, max = 100, default = 2, page = PlagueGenetics, translation = PlagueGenetics_Production5Parts,
+}
+
+option PlagueGenetics.Workshop1
+{
+    type = integer, min = 0, max = 100, default = 10, page = PlagueGenetics, translation = PlagueGenetics_Workshop1,
+}
+
+option PlagueGenetics.Workshop2
+{
+    type = integer, min = 0, max = 500, default = 20, page = PlagueGenetics, translation = PlagueGenetics_Workshop2,
+}
+
+option PlagueGenetics.Workshop3
+{
+    type = integer, min = 0, max = 100, default = 20, page = PlagueGenetics, translation = PlagueGenetics_Workshop3,
+}
+
+option PlagueGenetics.Workshop4
+{
+    type = integer, min = 0, max = 500, default = 35, page = PlagueGenetics, translation = PlagueGenetics_Workshop4,
+}
+
+option PlagueGenetics.Workshop5
+{
+    type = integer, min = 0, max = 100, default = 30, page = PlagueGenetics, translation = PlagueGenetics_Workshop5,
+}
+
+option PlagueGenetics.Defense1
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_Defense1,
+}
+
+option PlagueGenetics.Defense2
+{
+    type = integer, min = 0, max = 1000, default = 50, page = PlagueGenetics, translation = PlagueGenetics_Defense2,
+}
+
+option PlagueGenetics.Defense3
+{
+    type = integer, min = 0, max = 1000, default = 75, page = PlagueGenetics, translation = PlagueGenetics_Defense3,
+}
+
+option PlagueGenetics.Defense4
+{
+    type = integer, min = 0, max = 100, default = 2, page = PlagueGenetics, translation = PlagueGenetics_Defense4,
+}
+
+option PlagueGenetics.Defense5
+{
+    type = integer, min = 0, max = 1000, default = 100, page = PlagueGenetics, translation = PlagueGenetics_Defense5,
+}
+
+option PlagueGenetics.Defense5Repair
+{
+    type = integer, min = 0, max = 100, default = 5, page = PlagueGenetics, translation = PlagueGenetics_Defense5Repair,
+}
+
+option PlagueGenetics.Services1
+{
+    type = integer, min = 0, max = 100, default = 15, page = PlagueGenetics, translation = PlagueGenetics_Services1,
+}
+
+option PlagueGenetics.Services2
+{
+    type = integer, min = 0, max = 1000, default = 50, page = PlagueGenetics, translation = PlagueGenetics_Services2,
+}
+
+option PlagueGenetics.Services3
+{
+    type = integer, min = 0, max = 100, default = 30, page = PlagueGenetics, translation = PlagueGenetics_Services3,
+}
+
+option PlagueGenetics.Services4
+{
+    type = integer, min = 0, max = 1000, default = 100, page = PlagueGenetics, translation = PlagueGenetics_Services4,
+}
+
+option PlagueGenetics.Services5
+{
+    type = integer, min = 0, max = 10000, default = 400, page = PlagueGenetics, translation = PlagueGenetics_Services5,
+}
+
+option PlagueGenetics.Husbandry1
+{
+    type = integer, min = 0, max = 500, default = 20, page = PlagueGenetics, translation = PlagueGenetics_Husbandry1,
+}
+
+option PlagueGenetics.Husbandry2
+{
+    type = integer, min = 0, max = 500, default = 25, page = PlagueGenetics, translation = PlagueGenetics_Husbandry2,
+}
+
+option PlagueGenetics.Husbandry3
+{
+    type = integer, min = 0, max = 100, default = 20, page = PlagueGenetics, translation = PlagueGenetics_Husbandry3,
+}
+
+option PlagueGenetics.Husbandry4
+{
+    type = integer, min = 0, max = 10, default = 1, page = PlagueGenetics, translation = PlagueGenetics_Husbandry4,
+}
+
+option PlagueGenetics.Husbandry5
+{
+    type = integer, min = 0, max = 500, default = 50, page = PlagueGenetics, translation = PlagueGenetics_Husbandry5,
+}
+
+option PlagueGenetics.Fieldlab2
+{
+    type = integer, min = 0, max = 500, default = 25, page = PlagueGenetics, translation = PlagueGenetics_Fieldlab2,
+}
+
+option PlagueGenetics.MutMuscle
+{
+    type = integer, min = 0, max = 100, default = 8, page = PlagueGenetics, translation = PlagueGenetics_MutMuscle,
+}
+
+option PlagueGenetics.MutMuscleHunger
+{
+    type = integer, min = 0, max = 1000, default = 30, page = PlagueGenetics, translation = PlagueGenetics_MutMuscleHunger,
+}
+
+option PlagueGenetics.MutMuscleZombie
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_MutMuscleZombie,
+}
+
+option PlagueGenetics.MutHeart
+{
+    type = integer, min = 0, max = 500, default = 40, page = PlagueGenetics, translation = PlagueGenetics_MutHeart,
+}
+
+option PlagueGenetics.MutHeartDrain
+{
+    type = integer, min = 0, max = 100, default = 25, page = PlagueGenetics, translation = PlagueGenetics_MutHeartDrain,
+}
+
+option PlagueGenetics.MutHeartPanic
+{
+    type = integer, min = 0, max = 1000, default = 50, page = PlagueGenetics, translation = PlagueGenetics_MutHeartPanic,
+}
+
+option PlagueGenetics.MutSkin
+{
+    type = integer, min = 0, max = 100, default = 50, page = PlagueGenetics, translation = PlagueGenetics_MutSkin,
+}
+
+option PlagueGenetics.MutSkinSpeed
+{
+    type = integer, min = 0, max = 90, default = 10, page = PlagueGenetics, translation = PlagueGenetics_MutSkinSpeed,
+}
+
+option PlagueGenetics.MutSkinNoise
+{
+    type = integer, min = 0, max = 500, default = 30, page = PlagueGenetics, translation = PlagueGenetics_MutSkinNoise,
+}
+
+option PlagueGenetics.MutSkinZombie
+{
+    type = integer, min = 0, max = 1000, default = 25, page = PlagueGenetics, translation = PlagueGenetics_MutSkinZombie,
+}
+
+option PlagueGenetics.MutBlood
+{
+    type = integer, min = 0, max = 100, default = 80, page = PlagueGenetics, translation = PlagueGenetics_MutBlood,
+}
+
+option PlagueGenetics.MutBloodHeal
+{
+    type = integer, min = 0, max = 500, default = 50, page = PlagueGenetics, translation = PlagueGenetics_MutBloodHeal,
+}
+
+option PlagueGenetics.MutBloodThirst
+{
+    type = integer, min = 0, max = 1000, default = 75, page = PlagueGenetics, translation = PlagueGenetics_MutBloodThirst,
+}
+
+option PlagueGenetics.MutEyes
+{
+    type = integer, min = 0, max = 100, default = 100, page = PlagueGenetics, translation = PlagueGenetics_MutEyes,
+}
+
+option PlagueGenetics.MutEyesDay
+{
+    type = integer, min = 0, max = 90, default = 25, page = PlagueGenetics, translation = PlagueGenetics_MutEyesDay,
+}
+
+option PlagueGenetics.MutEyesZombie
+{
+    type = integer, min = 0, max = 1000, default = 50, page = PlagueGenetics, translation = PlagueGenetics_MutEyesZombie,
+}
+
+option PlagueGenetics.MutLungs
+{
+    type = integer, min = 0, max = 100, default = 90, page = PlagueGenetics, translation = PlagueGenetics_MutLungs,
+}
+
+option PlagueGenetics.MutLungsCough
+{
+    type = integer, min = 1, max = 1440, default = 60, page = PlagueGenetics, translation = PlagueGenetics_MutLungsCough,
+}
+
+option PlagueGenetics.MutLungsNoise
+{
+    type = integer, min = 0, max = 100, default = 12, page = PlagueGenetics, translation = PlagueGenetics_MutLungsNoise,
+}
+
+option PlagueGenetics.MutMetabolism
+{
+    type = integer, min = 0, max = 100, default = 100, page = PlagueGenetics, translation = PlagueGenetics_MutMetabolism,
+}
+
+option PlagueGenetics.MutMetabolismHunger
+{
+    type = integer, min = 0, max = 1000, default = 60, page = PlagueGenetics, translation = PlagueGenetics_MutMetabolismHunger,
+}
+
+option PlagueGenetics.RejVision
+{
+    type = integer, min = 0, max = 90, default = 20, page = PlagueGenetics, translation = PlagueGenetics_RejVision,
+}
+
+option PlagueGenetics.RejTremor
+{
+    type = integer, min = 0, max = 90, default = 15, page = PlagueGenetics, translation = PlagueGenetics_RejTremor,
+}
+
+option PlagueGenetics.RejSkin
+{
+    type = integer, min = 0, max = 500, default = 25, page = PlagueGenetics, translation = PlagueGenetics_RejSkin,
+}
+
+option PlagueGenetics.RejStomach
+{
+    type = integer, min = 0, max = 500, default = 50, page = PlagueGenetics, translation = PlagueGenetics_RejStomach,
+}
+
+option PlagueGenetics.RejHearing
+{
+    type = integer, min = 0, max = 90, default = 25, page = PlagueGenetics, translation = PlagueGenetics_RejHearing,
+}

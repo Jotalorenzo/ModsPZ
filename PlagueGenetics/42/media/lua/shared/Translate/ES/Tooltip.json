@@ -1,0 +1,13 @@
+{
+    "Tooltip_PG_BaseTable": "Aquí se entregan los núcleos de corazón y se mejora la base. Solo dentro de tu refugio, y una por refugio. No se puede mover ni desmontar.",
+    "Tooltip_PG_GeneticSample": "Lo que quedó de un superviviente. Solo le sirve a su dueño.",
+    "Tooltip_PG_GeneticSample_of": "Muestra genética de %1. Guarda %2 puntos. Solo %1 puede usarla: clic derecho, Usar muestra genética.",
+    "Tooltip_PG_HeartCore": "Núcleo de un corazón de plaga. Llévalo a la mesa de la base para mejorar el refugio.",
+    "Tooltip_PG_HeartCore_T1": "Tier 1. Núcleo de un corazón de plaga. Llévalo a la mesa de la base para mejorar el refugio.",
+    "Tooltip_PG_HeartCore_T2": "Tier 2. Núcleo de un corazón de plaga. Llévalo a la mesa de la base para mejorar el refugio.",
+    "Tooltip_PG_HeartCore_T3": "Tier 3. Núcleo de un corazón de plaga. Llévalo a la mesa de la base para mejorar el refugio.",
+    "Tooltip_PG_Injection": "Clic derecho para inyectártela, o clic derecho sobre alguien que esté a tu lado. Dura hasta la muerte, tiene algo malo además de lo bueno y el cuerpo puede rechazarla.",
+    "Tooltip_PG_MutatedTissue": "Tejido de un corazón de plaga que no deja de cambiar. Sirve para fabricar mutaciones en una estación de laboratorio.",
+    "Tooltip_PG_ProductionStation": "Cada día de juego fabrica los recursos que la base ha desbloqueado y los deja en su contenedor. Necesita Producción 1. Solo dentro de tu refugio, y una por refugio. No se puede mover ni desmontar.",
+    "Tooltip_PG_WaterReserve": "Cisterna que se llena con agua limpia cuando llueve. Necesita Servicios 5. Solo dentro de tu refugio, al aire libre, y una por refugio. No se puede mover ni desmontar."
+}

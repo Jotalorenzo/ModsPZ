@@ -1,0 +1,15 @@
+name=Project Viewpoint: Kentucky Nights (Beta)
+id=ProjectViewpointStars
+author=bw054
+modversion=0.1.4
+versionMin=42.22.2
+versionMax=42.23
+require=\Viewpoint,\ZombieBuddy
+ZBVersionMin=2.3.0
+javaJarFile=media/java/client/ProjectViewpointStars.jar
+javaPkgName=viewpointstars
+description=Catalogue-based stars oriented for Louisville, Kentucky using the in-game date and local clock. Enhanced stars and Milky Way; clouds and daylight preserved. Beta.
+poster=poster.png
+
+
+

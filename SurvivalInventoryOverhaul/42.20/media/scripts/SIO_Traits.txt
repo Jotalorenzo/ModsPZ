@@ -1,0 +1,12 @@
+module SurvivalInventoryOverhaul
+{
+    character_trait_definition SurvivalInventoryOverhaul:packmule
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = SurvivalInventoryOverhaul:packmule,
+        Cost = 4,
+        UIName = UI_trait_SIOPackMule,
+        UIDescription = UI_trait_SIOPackMuleDesc,
+    }
+}

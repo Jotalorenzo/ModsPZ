@@ -1,0 +1,119 @@
+/* DisplayName is what a dedicated server uses: it does not load the texts of mods, and the game gives weight 0 to an item
+   whose name is its own id. Players read ItemName.json instead. */
+module PlagueGenetics
+{
+    imports
+    {
+        Base
+    }
+
+    item HeartCore
+    {
+        DisplayName = Plague Heart Core,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 5.0,
+        Icon = PlagueHeartCore,
+        Tooltip = Tooltip_PG_HeartCore,
+        WorldStaticModel = Base.AnimalBrain,
+    }
+
+    item MutatedTissue
+    {
+        DisplayName = Mutated Tissue,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = PlagueMutatedTissue,
+        Tooltip = Tooltip_PG_MutatedTissue,
+        WorldStaticModel = Base.MincedMeat_Ground,
+    }
+
+    item GeneticSample
+    {
+        DisplayName = Genetic Sample,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.2,
+        Icon = PlagueGeneticSample,
+        Tooltip = Tooltip_PG_GeneticSample,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_muscle
+    {
+        DisplayName = Injection: Mutated Muscle,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutMuscle,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_heart
+    {
+        DisplayName = Injection: Racing Heart,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutHeart,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_skin
+    {
+        DisplayName = Injection: Hardened Skin,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutSkin,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_blood
+    {
+        DisplayName = Injection: Thick Blood,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutBlood,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_eyes
+    {
+        DisplayName = Injection: Plague Eyes,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutEyes,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_lungs
+    {
+        DisplayName = Injection: Hive Lungs,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutLungs,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+
+    item Injection_mut_metabolism
+    {
+        DisplayName = Injection: Voracious Metabolism,
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = PlagueInjectionMutMetabolism,
+        Tooltip = Tooltip_PG_Injection,
+        WorldStaticModel = Base.PenFancyWorld,
+    }
+}

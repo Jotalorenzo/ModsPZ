@@ -1,0 +1,7 @@
+name=Better Exhausted Idle
+id=BetterExhaustedIdle
+description=Visual exhaustion gestures from Endurance level 2, one-handed item hiding and optional Better Tired Idle coordination. Thanks to The Indie Stone for creating Project Zomboid (https://projectzomboid.com/), which made this possible. This is an unofficial fan production for non-commercial purposes made under the Indie Stone Terms (https://projectzomboid.com/terms/).
+poster=poster.png
+modversion=1.1.1
+versionMin=42.21.0
+versionMax=42.23

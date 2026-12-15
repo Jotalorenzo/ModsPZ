@@ -1,0 +1,11 @@
+name=Project Viewpoint: KK's Shelves in 3D
+id=ProjectViewpointShelves
+description=Adaptive empty, lightly stocked and heavily stocked 3D shelves for Project Viewpoint. Original meshes and textures.
+author=Kauno
+modversion=0.4.9
+versionMin=42.22
+versionMax=42.22
+require=\Viewpoint,\ZombieBuddy
+javaJarFile=media/java/client/ProjectViewpointShelves.jar
+javaPkgName=pz.viewpointcontainers
+ZBVersionMin=2.3.2

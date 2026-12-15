@@ -1,0 +1,10 @@
+name=Survival Inventory Overhaul
+id=SurvivalInventoryOverhaul
+author=-NH2
+description=A polished tile inventory and equipment overhaul with unified worn storage, physical item shapes, pockets, bulk limits, multiplayer synchronization, and a public content-mod compatibility API.
+require=\UnifiedCarryWeightFramework
+modversion=0.7.48
+versionMin=42.20
+versionMax=42.20
+pzversion=42
+tags=Build 42;Interface;Gameplay;QoL;Multiplayer

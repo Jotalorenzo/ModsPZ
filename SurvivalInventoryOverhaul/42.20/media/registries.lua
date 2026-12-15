@@ -1,0 +1,1 @@
+SurvivalInventoryOverhaul_PackMuleTrait = CharacterTrait.register("SurvivalInventoryOverhaul:packmule")

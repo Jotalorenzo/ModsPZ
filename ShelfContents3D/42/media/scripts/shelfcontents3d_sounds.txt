@@ -1,0 +1,177 @@
+module Base
+{
+	sound ShelfContents3D_DrawerOpen
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/DrawerOpen_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DrawerOpen_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_DrawerClose
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/DrawerClose_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DrawerClose_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_DoorOpen
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_3.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_4.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_5.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_6.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_7.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorOpen_8.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_DoorClose
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorClose_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/DoorClose_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_FridgeOpen
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/FridgeOpen_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/FridgeOpen_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_FridgeClose
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/FridgeClose_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/FridgeClose_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_LockerOpen
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/LockerOpen_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/LockerOpen_2.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+	sound ShelfContents3D_LockerClose
+	{
+		category = World,
+		is3D = true,
+		clip
+		{
+			file = media/sound/ShelfContents3D/LockerClose_1.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/LockerClose_3.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+		clip
+		{
+			file = media/sound/ShelfContents3D/LockerClose_4.ogg,
+			distanceMax = 12,
+			volume = 0.4,
+		}
+	}
+
+}

@@ -1,0 +1,179 @@
+VERSION = 1,
+
+option SurvivalInventoryOverhaul.PlayerBaseTiles
+{
+    type = integer,
+    min = 5,
+    max = 50,
+    default = 15,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_PlayerBaseTiles,
+}
+
+option SurvivalInventoryOverhaul.FloorTiles
+{
+    type = integer,
+    min = 25,
+    max = 400,
+    default = 100,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_FloorTiles,
+}
+
+option SurvivalInventoryOverhaul.MaximumReduction
+{
+    type = integer,
+    min = 0,
+    max = 90,
+    default = 90,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_MaximumReduction,
+}
+
+option SurvivalInventoryOverhaul.AutoRotatePickup
+{
+    type = boolean,
+    default = false,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_AutoRotatePickup,
+}
+
+option SurvivalInventoryOverhaul.UseTransferTime
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_UseTransferTime,
+}
+
+option SurvivalInventoryOverhaul.DebugLogging
+{
+    type = boolean,
+    default = false,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_DebugLogging,
+}
+
+option SurvivalInventoryOverhaul.BagCapacityMultiplier
+{
+    type = integer,
+    min = 25,
+    max = 300,
+    default = 100,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_BagCapacityMultiplier,
+}
+
+option SurvivalInventoryOverhaul.PocketCapacityMultiplier
+{
+    type = integer,
+    min = 0,
+    max = 300,
+    default = 100,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_PocketCapacityMultiplier,
+}
+
+option SurvivalInventoryOverhaul.ReductionMultiplier
+{
+    type = integer,
+    min = 0,
+    max = 300,
+    default = 100,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_ReductionMultiplier,
+}
+
+option SurvivalInventoryOverhaul.TileScalePreset
+{
+    type = enum,
+    numValues = 3,
+    default = 2,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_TileScalePreset,
+    valueTranslation = SurvivalInventoryOverhaul_TileScalePresetValues,
+}
+
+option SurvivalInventoryOverhaul.EnableAutoLootSystem
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_EnableAutoLootSystem,
+}
+
+option SurvivalInventoryOverhaul.UseCategoryColors
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_UseCategoryColors,
+}
+
+option SurvivalInventoryOverhaul.SmartUnknownSizing
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_SmartUnknownSizing,
+}
+
+option SurvivalInventoryOverhaul.UnknownItemDefaultSize
+{
+    type = integer,
+    min = 1,
+    max = 2,
+    default = 1,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_UnknownItemDefaultSize,
+}
+
+option SurvivalInventoryOverhaul.EquipmentPanelWidth
+{
+    type = integer,
+    min = 370,
+    max = 460,
+    default = 390,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_EquipmentPanelWidth,
+}
+
+option SurvivalInventoryOverhaul.ShowConditionPercent
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_ShowConditionPercent,
+}
+
+option SurvivalInventoryOverhaul.AutoSwap
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_AutoSwap,
+}
+
+option SurvivalInventoryOverhaul.InventoryOnRight
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_InventoryOnRight,
+}
+
+option SurvivalInventoryOverhaul.ShowEquipmentPanel
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_ShowEquipmentPanel,
+}
+
+option SurvivalInventoryOverhaul.AllowLockedManualDrag
+{
+    type = boolean,
+    default = true,
+    page = SurvivalInventoryOverhaul,
+    translation = SurvivalInventoryOverhaul_AllowLockedManualDrag,
+}
